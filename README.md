@@ -1,2 +1,2 @@
-# RN-Music-Player
-A smart music player with local &amp; online playback, mini player, favorites, shuffle/repeat, live auto-synced lyrics, up-next queue, and a powerful equalizer with presets like Jazz, Rock, and Classical.
+A full-featured music player that seamlessly blends local and online music.
+It supports local song loading, online search with a mini player, favorites, shuffle & repeat, smart up-next queue, live lyrics with automatic lyric detection and download, and a powerful equalizer with both manual controls and presets like Jazz, Rock, and Classical—for a smooth, personalized listening experience. 🎶
